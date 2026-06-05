@@ -1,0 +1,2 @@
+# VitaStudio
+VitaStudio is a study and productivity app that helps students build focus and consistent learning habits. Every study session grows your virtual forest, turning effort into visible progress.  When distraction hits, use the Kinesthetic Reset Method to regain focus through simple movement-based techniques that help reset your mind and return to studying.  With habit tracking, focus tools, and an engaging growth system, VitaStudio makes studying more motivating and structured.
